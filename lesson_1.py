@@ -58,8 +58,11 @@ def find_average_list(number_list):
 
 """my_list = [22, 3, 5, 2, 8, 2, -23, 8, 23, 5]
 print(min(my_list))
-unique_list = [num for num in my_list if my_list.count(num) == 1]
-print(unique_list)"""
+unique_list = []
+for num in my_list:
+    if num not in unique_list:
+        unique_list.append(num)
+print("Без дублікатів:", unique_list)"""
 
 """replaced_list = my_list.copy()
 for i in range(len(replaced_list)):
